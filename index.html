@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Carta para Mamá</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-particles" id="bgParticles"></div>
+
+  <!-- Sobre -->
+  <div class="envelope-screen" id="envelopeScreen">
+    <div class="envelope">
+      <div class="envelope-flap"></div>
+      <div class="envelope-body">
+        <div class="envelope-icon">🌸</div>
+      </div>
+    </div>
+    <p class="envelope-label">♡ Una carta para ti, mamá ♡</p>
+  </div>
+
+  <!-- Ventana carta -->
+  <div class="letter-container" id="letterContainer" style="display:none;">
+    <div class="letter-window">
+
+      <div class="title-bar">
+        <span class="title-text">MOM♥</span>
+        <div class="window-btns">
+          <span>-</span>
+          <span>□</span>
+          <span>✕</span>
+        </div>
+      </div>
+
+      <div class="flowers-row">
+        <span>🌸</span>
+        <span class="dot">·</span>
+        <span>💐</span>
+        <span class="dot">·</span>
+        <span>🌸</span>
+      </div>
+
+      <div class="letter-window-body">
+        <h1 class="letter-title" id="letterTitle">¿Eres la mejor mamá del mundo?</h1>
+
+        <div class="cat-container">
+          <div class="pixel-mama" id="letterMama">❤️</div>
+        </div>
+
+        <div class="buttons" id="letterButtons">
+          <button class="btn yes-btn" id="yesBtn" onclick="handleYes()">¡SÍ!</button>
+          <button class="btn no-btn"  id="noBtn"  onmouseover="runAway()" onclick="handleNo()">No</button>
+        </div>
+
+        <p class="final-text" id="finalText" style="display:none;">
+          <strong>¡Feliz Día, Mamá!</strong><br/>
+          Gracias por todo tu amor 💐<br/>
+          ¡Te quiero muchísimo! ❣️
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
